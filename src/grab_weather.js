@@ -1,4 +1,4 @@
-const key = "YOUR_VISUAL_CROSSING_API_KEY";
+const key = "6Q2BTL47TAKYWV3ZSX3RX55HA";
 
 async function grabWeather(location) {
     const url = `https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/${encodeURIComponent(location)}?key=${key}`;
